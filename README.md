@@ -1,5 +1,15 @@
 # Terrain Precision Fix
 
+> [!IMPORTANT]
+> **This mod is no longer maintained here.** It has been merged into **[No More Workarounds](https://github.com/lhervier/KSP-Fix-NoMoreWorkarounds)**,
+> a single pack of fixes for KSP 1.12. Its fixes now live in [ground](https://github.com/lhervier/KSP-Fix-NoMoreWorkarounds/tree/main/docs/ground) (the terrain, the statics,
+> the scatter, the rocks), [construction](https://github.com/lhervier/KSP-Fix-NoMoreWorkarounds/tree/main/docs/construction/ground-anchor) (the ground anchor),
+> [stock-workarounds](https://github.com/lhervier/KSP-Fix-NoMoreWorkarounds/tree/main/docs/stock-workarounds/lone-parts) (a part lying alone) and
+> [common](https://github.com/lhervier/KSP-Fix-NoMoreWorkarounds/tree/main/docs/common/planet-frame) (the planet frame).
+>
+> If you installed it, remove its `GameData/KSPFixTerrainPrecision` folder before installing No More Workarounds,
+> or its patches would be applied twice.
+
 **⚠️ Work in progress.** This is an active investigation, not a finished mod. The figures, the code and the conclusions on these pages can still change, and several questions are still open — each page has its own *Work in progress*.
 
 A mod for stock KSP 1.12: several fixes for the ground and for what stands on it, the runways, launchpads and
